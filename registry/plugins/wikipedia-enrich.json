@@ -7,8 +7,20 @@
   "type": "widget",
   "icon": "BookOpenText",
   "homepage": "https://github.com/Saxbeck/WikipediaEnrich",
-  "screenshotUrl": "https://raw.githubusercontent.com/Saxbeck/WikipediaEnrich/97b6599f3beb30ed85cb8307b2bc253054767775/docs/screenshot.png",
+  "screenshotUrl": "https://raw.githubusercontent.com/Saxbeck/WikipediaEnrich/7789f0638da78de5b5da1a4db30f8bda2f0f4b70/docs/screenshot.png",
   "versions": [
+    {
+      "version": "1.2.2",
+      "gitTag": "v1.2.2",
+      "commitSha": "7789f0638da78de5b5da1a4db30f8bda2f0f4b70",
+      "downloadUrl": "https://github.com/Saxbeck/WikipediaEnrich/releases/download/v1.2.2/plugin.zip",
+      "sha256": "2178ee1b842bb05555bf44cd9621c1a1ab858848bd047a6544d8854b7a2038ae",
+      "trek": ">=4.0.0 <6.0.0",
+      "size": 31167,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-09T12:04:21Z"
+    },
     {
       "version": "1.2.1",
       "gitTag": "v1.2.1",
