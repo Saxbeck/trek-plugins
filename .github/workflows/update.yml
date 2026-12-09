@@ -1,0 +1,45 @@
+name: Update registry
+
+# Looks for new releases of the plugins in plugins.json, refreshes the mirrored community
+# plugins, and commits registry/ and dist/index.json when something changed.
+on:
+  schedule:
+    - cron: '17 * * * *' # every hour
+  workflow_dispatch: # Actions tab -> Update registry -> Run workflow, for "now"
+  push:
+    branches: [main]
+    paths: ['plugins.json', 'scripts/**', '.github/workflows/update.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-registry
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Rebuild the registry
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/update.mjs
+
+      - name: Commit what changed
+        run: |
+          git add registry dist
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the registry index"
+          git push

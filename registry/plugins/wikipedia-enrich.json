@@ -1,0 +1,25 @@
+{
+  "id": "wikipedia-enrich",
+  "name": "Wikipedia Enrich",
+  "author": "Saxbeck",
+  "description": "Fills a place's About text with a short Wikipedia summary and a link to the article.",
+  "repo": "Saxbeck/WikipediaEnrich",
+  "type": "widget",
+  "icon": "BookOpenText",
+  "homepage": "https://github.com/Saxbeck/WikipediaEnrich",
+  "screenshotUrl": "https://raw.githubusercontent.com/Saxbeck/WikipediaEnrich/97b6599f3beb30ed85cb8307b2bc253054767775/docs/screenshot.png",
+  "versions": [
+    {
+      "version": "1.2.1",
+      "gitTag": "v1.2.1",
+      "commitSha": "97b6599f3beb30ed85cb8307b2bc253054767775",
+      "downloadUrl": "https://github.com/Saxbeck/WikipediaEnrich/releases/download/v1.2.1/plugin.zip",
+      "sha256": "45eb93794c13aa1519c318ae124a629e28d662f6119e945d43a47d603ce4a736",
+      "trek": ">=4.0.0 <6.0.0",
+      "size": 28381,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-09T11:26:47Z"
+    }
+  ]
+}

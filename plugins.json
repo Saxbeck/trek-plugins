@@ -1,0 +1,6 @@
+{
+  "plugins": [
+    "Saxbeck/WikipediaEnrich"
+  ],
+  "mirror": "https://raw.githubusercontent.com/liketrek/TREK-Plugins/main/dist/index.json"
+}
